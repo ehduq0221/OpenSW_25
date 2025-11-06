@@ -5,5 +5,7 @@ int main(void){
     foo();
     goo();
 
+    printf("--- foo goo is end ---\n");
+
     return 0;
 }
