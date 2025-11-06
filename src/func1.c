@@ -4,11 +4,3 @@
 void foo(void){
     printf("I AM FOO\n");
 }
-
-void foofoo(void){
-    printf("I AM FOO FOO\n");
-}
-
-void fooofoofoo(void){
-    printf("I AM FOO FOO FOO\n");
-}
